@@ -1,0 +1,7 @@
+# Remember plugin runtime state (not part of the plugin)
+.remember/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp

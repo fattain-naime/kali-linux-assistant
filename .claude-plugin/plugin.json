@@ -1,0 +1,23 @@
+{
+  "name": "kali-linux-assistant",
+  "displayName": "Kali Linux Assistant",
+  "version": "1.0.0",
+  "description": "Verified Kali Linux and NetHunter guidance: installation, rolling updates, the full tool index, capability limits, troubleshooting, and ecosystem utilities.",
+  "author": {
+    "name": "Kali Linux Assistant Maintainers"
+  },
+  "homepage": "https://github.com/fattain-naime/kali-linux-assistant",
+  "repository": "https://github.com/fattain-naime/kali-linux-assistant",
+  "license": "MIT",
+  "keywords": [
+    "kali",
+    "kali-linux",
+    "nethunter",
+    "pentest",
+    "security",
+    "forensics",
+    "proot",
+    "android"
+  ],
+  "defaultEnabled": true
+}
