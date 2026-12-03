@@ -2,7 +2,7 @@
   "name": "kali-linux-assistant",
   "displayName": "Kali Linux Assistant",
   "version": "1.0.0",
-  "description": "Verified Kali Linux and NetHunter guidance: installation, rolling updates, the full tool index, capability limits, troubleshooting, and ecosystem utilities.",
+  "description": "Free, open-source Claude Code plugin providing verified Kali Linux and NetHunter guidance: installation, rolling updates, the complete tool index, capability limits, troubleshooting, and ecosystem utilities.",
   "author": {
     "name": "Kali Linux Assistant Maintainers"
   },
