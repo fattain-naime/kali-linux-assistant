@@ -17,7 +17,8 @@
     "security",
     "forensics",
     "proot",
-    "android"
+    "android",
+    "open-source"
   ],
   "defaultEnabled": true
 }
