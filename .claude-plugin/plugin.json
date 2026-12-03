@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "Free, open-source Claude Code plugin providing verified Kali Linux and NetHunter guidance: installation, rolling updates, the complete tool index, capability limits, troubleshooting, and ecosystem utilities.",
   "author": {
-    "name": "Kali Linux Assistant Maintainers"
+    "name": "Fattain Naime"
   },
   "homepage": "https://github.com/fattain-naime/kali-linux-assistant",
   "repository": "https://github.com/fattain-naime/kali-linux-assistant",
